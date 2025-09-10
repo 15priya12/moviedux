@@ -1,7 +1,7 @@
 import React from "react";
 import "../styles.css";
 
-export default function MovieCard({ movie, Watchlist, toggleWatchList }) {
+export default function MovieCard({ movie, iswatchlisted, toggleWatchList }) {
   const handleError = (e) => {
     e.target.src = "images/default.jpg";
   };
@@ -32,12 +32,12 @@ export default function MovieCard({ movie, Watchlist, toggleWatchList }) {
         <label className="switch">
           <input
             type="checkbox"
-            checked={Watchlist}
+            checked={iswatchlisted}
             onChange={() => toggleWatchList(movie.id)}
           ></input>
           <span className="slider">
             <span className="slider-label">
-              {Watchlist ? "In watchList" : "Add to the WatchList"}
+              {iswatchlisted ? "In watchList" : "Add to the WatchList"}
             </span>
           </span>
         </label>

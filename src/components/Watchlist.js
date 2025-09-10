@@ -12,7 +12,7 @@ export default function Watchlist({ movies, watchlist, toggleWatchList }) {
               movie={movie}
               key={id}
               toggleWatchList={toggleWatchList}
-              watchlist={true}
+              iswatchlisted={true}
             ></MovieCard>
           );
         })}

@@ -97,7 +97,7 @@ export default function MoviesGrid({ movies, watchlist, toggleWatchList }) {
             movie={movie}
             key={movie.id}
             toggleWatchList={toggleWatchList}
-            watchlisted={watchlist.includes(movie.id)}
+            iswatchlisted={watchlist.includes(movie.id)}
           ></MovieCard>
         ))}
       </div>

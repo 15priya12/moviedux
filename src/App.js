@@ -9,13 +9,12 @@ import { BrowserRouter as Router, Routes, Route, Link } from "react-router-dom";
 import { useState, useEffect } from "react";
 function App() {
   const [movies, setMovies] = useState([]);
+  const [watchlist, setWatchlist] = useState([]);
   useEffect(() => {
     fetch("movies.json")
       .then((response) => response.json())
       .then((data) => setMovies(data));
   }, []);
-
-  const [watchlist, setWatchlist] = useState([]);
 
   const toggleWatchList = (movieID) => {
     setWatchlist((prev) =>
